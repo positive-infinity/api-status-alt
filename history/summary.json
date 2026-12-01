@@ -4,17 +4,17 @@
     "url": "$PI_ALT1_API_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "pi-alt1",
-    "status": "degraded",
-    "uptime": "79.87%",
-    "uptimeDay": "11.20%",
+    "status": "down",
+    "uptime": "79.81%",
+    "uptimeDay": "0.00%",
     "uptimeWeek": "9.02%",
     "uptimeMonth": "9.15%",
-    "uptimeYear": "79.87%",
+    "uptimeYear": "79.81%",
     "time": 4357,
-    "timeDay": 24753,
-    "timeWeek": 23210,
-    "timeMonth": 20890,
-    "timeYear": 4556,
+    "timeDay": 24724,
+    "timeWeek": 22237,
+    "timeMonth": 20512,
+    "timeYear": 4555,
     "dailyMinutesDown": {
       "2026-04-14": 204,
       "2026-04-15": 363,
@@ -123,7 +123,7 @@
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1367,
-      "2026-12-01": 483
+      "2026-12-01": 760
     }
   },
   {
@@ -132,16 +132,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "pi-alt2",
     "status": "degraded",
-    "uptime": "80.15%",
-    "uptimeDay": "11.29%",
+    "uptime": "80.09%",
+    "uptimeDay": "0.00%",
     "uptimeWeek": "9.05%",
     "uptimeMonth": "9.29%",
-    "uptimeYear": "80.15%",
+    "uptimeYear": "80.09%",
     "time": 5049,
-    "timeDay": 25839,
+    "timeDay": 24124,
     "timeWeek": 22759,
-    "timeMonth": 23522,
-    "timeYear": 5153,
+    "timeMonth": 23729,
+    "timeYear": 5156,
     "dailyMinutesDown": {
       "2026-04-09": 166,
       "2026-04-10": 273,
@@ -243,7 +243,7 @@
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1365,
-      "2026-12-01": 483
+      "2026-12-01": 760
     }
   },
   {
@@ -260,7 +260,7 @@
     "time": 944,
     "timeDay": 750,
     "timeWeek": 1254,
-    "timeMonth": 1273,
+    "timeMonth": 1281,
     "timeYear": 955,
     "dailyMinutesDown": {
       "2026-03-04": 293,
@@ -340,8 +340,8 @@
     "time": 344,
     "timeDay": 987,
     "timeWeek": 526,
-    "timeMonth": 502,
-    "timeYear": 336,
+    "timeMonth": 486,
+    "timeYear": 335,
     "dailyMinutesDown": {
       "2026-08-05": 59,
       "2026-09-15": 224,
