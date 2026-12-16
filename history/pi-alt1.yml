@@ -1,7 +1,7 @@
 url: $PI_ALT1_API_URL
-status: up
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-16T08:12:25.376Z
+status: down
+code: 502
+responseTime: 656
+lastUpdated: 2026-12-16T16:25:16.123Z
 startTime: 2026-03-31T19:10:27.759Z
 generator: Upptime <https://github.com/upptime/upptime>
