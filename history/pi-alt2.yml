@@ -1,7 +1,7 @@
 url: $PI_ALT2_API_URL
 status: degraded
 code: 200
-responseTime: 43068
-lastUpdated: 2026-12-18T00:06:57.610Z
+responseTime: 40482
+lastUpdated: 2026-12-18T03:01:31.639Z
 startTime: 2026-03-31T19:10:36.070Z
 generator: Upptime <https://github.com/upptime/upptime>
