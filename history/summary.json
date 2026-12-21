@@ -4,16 +4,16 @@
     "url": "$PI_ALT1_API_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "pi-alt1",
-    "status": "degraded",
-    "uptime": "75.15%",
-    "uptimeDay": "35.21%",
-    "uptimeWeek": "34.75%",
+    "status": "down",
+    "uptime": "75.11%",
+    "uptimeDay": "24.14%",
+    "uptimeWeek": "33.89%",
     "uptimeMonth": "15.96%",
-    "uptimeYear": "75.15%",
-    "time": 4920,
-    "timeDay": 21040,
-    "timeWeek": 17589,
-    "timeMonth": 20438,
+    "uptimeYear": "75.11%",
+    "time": 4919,
+    "timeDay": 17020,
+    "timeWeek": 17052,
+    "timeMonth": 20161,
     "timeYear": 5174,
     "dailyMinutesDown": {
       "2026-04-18": 337,
@@ -140,7 +140,7 @@
       "2026-12-17": 1216,
       "2026-12-20": 614,
       "2026-12-19": 1440,
-      "2026-12-21": 481
+      "2026-12-21": 640
     }
   },
   {
@@ -148,15 +148,15 @@
     "url": "$PI_ALT2_API_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "pi-alt2",
-    "status": "degraded",
-    "uptime": "75.39%",
-    "uptimeDay": "35.36%",
-    "uptimeWeek": "34.79%",
+    "status": "down",
+    "uptime": "75.35%",
+    "uptimeDay": "24.29%",
+    "uptimeWeek": "33.92%",
     "uptimeMonth": "15.99%",
-    "uptimeYear": "75.39%",
+    "uptimeYear": "75.35%",
     "time": 5622,
-    "timeDay": 25996,
-    "timeWeek": 19916,
+    "timeDay": 21845,
+    "timeWeek": 19267,
     "timeMonth": 20676,
     "timeYear": 5800,
     "dailyMinutesDown": {
@@ -276,7 +276,7 @@
       "2026-12-17": 1215,
       "2026-12-20": 614,
       "2026-12-19": 1440,
-      "2026-12-21": 480
+      "2026-12-21": 639
     }
   },
   {
@@ -293,7 +293,7 @@
     "time": 950,
     "timeDay": 731,
     "timeWeek": 739,
-    "timeMonth": 867,
+    "timeMonth": 865,
     "timeYear": 963,
     "dailyMinutesDown": {
       "2026-03-04": 293,
@@ -373,7 +373,7 @@
     "time": 342,
     "timeDay": 212,
     "timeWeek": 510,
-    "timeMonth": 571,
+    "timeMonth": 574,
     "timeYear": 339,
     "dailyMinutesDown": {
       "2026-08-05": 59,
